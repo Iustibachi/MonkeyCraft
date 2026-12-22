@@ -35,6 +35,7 @@ The textures for the palm tree wood are from the mod **Biomes O' Plenty**, the l
 
 * [Iustibachi](https://github.com/Iustibachi)
 * [Humodelete](https://github.com/Humodelete)
+* [CesarFerrio](https://github.com/CesarFerrio)
 
 *(Add any other teammates here)*
 
