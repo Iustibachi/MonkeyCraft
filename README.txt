@@ -1,48 +1,45 @@
+# MonkeyCraft
 
-Source installation information for modders
--------------------------------------------
-This code follows the Minecraft Forge installation methodology. It will apply
-some small patches to the vanilla MCP source code, giving you and it access 
-to some of the data and functions you need to build a successful mod.
+**MonkeyCraft** is a **Minecraft Forge 1.21** mod that introduces magical summoning rituals, progression-based scepters, tameable monkey companions, tropical world generation, unique status effects, and a custom advancement tree.
 
-Note also that the patches are built against "un-renamed" MCP source code (aka
-SRG Names) - this means that you will not be able to read them directly against
-normal code.
+---
 
-Setup Process:
-==============================
+## Features
 
-Step 1: Open your command-line and browse to the folder where you extracted the zip file.
+* **Magic Scepters & Radial Menu:** Four tiers of magic scepters (Tiers 0–3) equipped with an energy and durability system. Switch between abilities and summons on the fly using an interactive radial menu.
+* **Animated Summoning Circles:** Cast summoning rituals featuring animated ground circles (`SummonCircleEntity`) to bring your allies into the world.
+* **Tameable Monkey Allies:** Discover and summon 4 distinct types of monkeys (`TamableAnimal`), each able to be tamed to fight and travel alongside you.
+* **Palm Trees & Wood Set:** Naturally generating palm trees that bring a tropical vibe to your world, complete with a full custom wood set and boats.
+* **Custom Effects & Potions:** Brew new potions and experience unique status effects, including the *Monkey Effect* and the *Doom Effect*.
+* **Equipment & Collectibles:** Includes themed items and equipable skulls/heads to customize your character.
+* **Advancement Tree:** A complete, custom progression tree designed to guide you through every tier, mechanic, and secret in the mod.
 
-Step 2: You're left with a choice.
-If you prefer to use Eclipse:
-1. Run the following command: `./gradlew genEclipseRuns`
-2. Open Eclipse, Import > Existing Gradle Project > Select Folder 
-   or run `gradlew eclipse` to generate the project.
+---
 
-If you prefer to use IntelliJ:
-1. Open IDEA, and import project.
-2. Select your build.gradle file and have it import.
-3. Run the following command: `./gradlew genIntellijRuns`
-4. Refresh the Gradle Project in IDEA if required.
+## Installation & Requirements
 
-If at any point you are missing libraries in your IDE, or you've run into problems you can 
-run `gradlew --refresh-dependencies` to refresh the local cache. `gradlew clean` to reset everything 
-(this does not affect your code) and then start the process again.
+1. Install **Minecraft Forge** for version **1.21**.
+2. Download or build the **MonkeyCraft** `.jar` file.
+3. Place the `.jar` file into your `.minecraft/mods` directory.
+4. Launch Minecraft using your Forge 1.21 profile and enjoy!
 
-Mapping Names:
-=============================
-By default, the MDK is configured to use the official mapping names from Mojang for methods and fields 
-in the Minecraft codebase. These names are covered by a specific license. All modders should be aware of this
-license, if you do not agree with it you can change your mapping names to other crowdsourced names in your 
-build.gradle. For the latest license text, refer to the mapping file itself, or the reference copy here:
-https://github.com/MinecraftForge/MCPConfig/blob/master/Mojang.md
+---
 
-Additional Resources: 
-=========================
-Community Documentation: https://docs.minecraftforge.net/en/latest/gettingstarted/
-LexManos' Install Video: https://youtu.be/8VEdtQLuLO0
-Forge Forums: https://forums.minecraftforge.net/
-Forge Discord: https://discord.minecraftforge.net/
+## Credits & Textures
 
-The textures for the palm tree wood are from the mod Biomes o' plenty, the leaves from the palm tree are from Tropicraft and the banana peel from Alex's mobs. The rest of the textures (PixelArt, 2D and 3D models) are original
+The textures for the palm tree wood are from the mod **Biomes O' Plenty**, the leaves from the palm tree are from **Tropicraft**, and the banana peel is from **Alex's Mobs**. The rest of the textures (PixelArt, 2D, and 3D models) are original.
+
+---
+
+## Team & Contributors
+
+* [Iustibachi](https://github.com/Iustibachi)
+* [Humodelete](https://github.com/Humodelete)
+
+*(Add any other teammates here)*
+
+---
+
+## License
+
+This project is open for educational and personal use. Feel free to explore the code and modify it for your own worlds.
